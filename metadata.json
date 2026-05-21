@@ -1,0 +1,6 @@
+{
+  "name": "SafeOps AI",
+  "description": "Plataforma inteligente de Gestão de SST (Segurança e Saúde no Trabalho) com assistente de IA para NRs, controle digital de EPIs e emissão de APRs.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
